@@ -8,7 +8,7 @@ import Nosotros from './about.jsx'
 import QuienesSomos from './QuienesSomos.jsx'
 import NuestraMision from './NuestraMision.jsx'
 import Catalogo from './catalogo.jsx'
-import Footer from './Footer.jsx'
+import Footer from "./footer.jsx";
 
 // Helper para resetear el scroll arriba cada vez que cambia la ruta
 function ScrollToTop() {
