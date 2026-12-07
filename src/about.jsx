@@ -1,6 +1,6 @@
 import React, { useEffect, useRef } from 'react';
 import aboutImg from '../imagenes/Recurso6.png';
-import './About.css';
+import "./about.css";
 
 function About() {
   const sectionRef = useRef(null);
