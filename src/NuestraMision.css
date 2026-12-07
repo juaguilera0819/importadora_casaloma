@@ -3,11 +3,7 @@
 .nuestra-mision {
   width: 100%;
   background-color: #f4f4f4;
-<<<<<<< HEAD
   padding: 3.5rem 2rem 5rem 2rem;
-=======
-  padding: 4rem 2rem 5rem 2rem;
->>>>>>> a681035d4b5d5088c824be9e6f87ee4c1f10338f
   box-sizing: border-box;
 }
 
@@ -15,13 +11,8 @@
   max-width: 1200px;
   margin: 0 auto;
   display: grid;
-<<<<<<< HEAD
   grid-template-columns: 1fr 1.05fr;
   gap: 3.5rem;
-=======
-  grid-template-columns: 1fr 1fr;
-  gap: 4rem;
->>>>>>> a681035d4b5d5088c824be9e6f87ee4c1f10338f
   align-items: center;
 }
 
@@ -45,22 +36,15 @@
 .nuestra-mision__descripcion {
   font-family: 'Montserrat', sans-serif;
   font-weight: 300;
-<<<<<<< HEAD
   color: #2b2b2b;
   font-size: 1.02rem;
   line-height: 1.65;
-=======
-  color: #0b101a;
-  font-size: 1.05rem;
-  line-height: 1.7;
->>>>>>> a681035d4b5d5088c824be9e6f87ee4c1f10338f
   margin: 0;
 }
 
 /* Caja de la imagen a la derecha */
 .nuestra-mision__caja-imagen {
   width: 100%;
-<<<<<<< HEAD
   aspect-ratio: 16 / 10;
   background-color: #333333;
   border-radius: 2px;
@@ -73,22 +57,13 @@
   object-fit: cover;
   object-position: center top;
   display: block;
-=======
-  aspect-ratio: 1.1 / 1;
-  background-color: #333333;
-  border-radius: 2px;
->>>>>>> a681035d4b5d5088c824be9e6f87ee4c1f10338f
 }
 
 /* --- CLASES Y ANIMACIONES AL HACER SCROLL --- */
 .reveal {
   opacity: 0;
   transform: translateY(40px);
-<<<<<<< HEAD
   transition: opacity 0.8s cubic-bezier(0.2, 0.8, 0.2, 1),
-=======
-  transition: opacity 0.8s cubic-bezier(0.2, 0.8, 0.2, 1), 
->>>>>>> a681035d4b5d5088c824be9e6f87ee4c1f10338f
               transform 0.8s cubic-bezier(0.2, 0.8, 0.2, 1);
   will-change: opacity, transform;
 }

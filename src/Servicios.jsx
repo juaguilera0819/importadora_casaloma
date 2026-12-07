@@ -1,6 +1,5 @@
 import React, { useEffect, useRef } from 'react';
 import './Servicios.css';
-<<<<<<< HEAD
 import asesoríaImg from '../imagenes/Recurso5.png';
 import instalacionImg from '../imagenes/Recurso4.png';
 import mantenimientoImg from '../imagenes/Recurso3.png';
@@ -31,8 +30,6 @@ const SERVICIOS_DATA = [
     alt: 'Mantenimiento y revisión de sistemas automotrices',
   },
 ];
-=======
->>>>>>> a681035d4b5d5088c824be9e6f87ee4c1f10338f
 
 function Services() {
   const sectionRef = useRef(null);
@@ -46,24 +43,16 @@ function Services() {
           }
         });
       },
-<<<<<<< HEAD
       { threshold: 0.15 }
     );
 
     const elements = sectionRef.current?.querySelectorAll('.reveal') || [];
-=======
-      { threshold: 0.15 } // Se activa cuando se ve el 15% de la sección
-    );
-
-    const elements = sectionRef.current.querySelectorAll('.reveal');
->>>>>>> a681035d4b5d5088c824be9e6f87ee4c1f10338f
     elements.forEach((el) => observer.observe(el));
 
     return () => observer.disconnect();
   }, []);
 
   return (
-<<<<<<< HEAD
     <section className="services" id="servicios" ref={sectionRef}>
       <div className="services__container">
         <h2 className="services__title reveal">NUESTROS SERVICIOS</h2>
@@ -86,21 +75,6 @@ function Services() {
               <p className="services__card-text">{servicio.descripcion}</p>
             </article>
           ))}
-=======
-    <section className="services" ref={sectionRef}>
-      <div className="services__container">
-        <h2 className="services__title reveal">NUESTROS SERVICIOS</h2>
-        <p className="services__description reveal">
-          En IMPORTADORA CASALOMA nos hemos convertido en la opción de confianza para los conductores
-          que se conforman con nada menos que una atención y calidad excepcionales.
-        </p>
-
-        {/* Grid de las 3 tarjetas */}
-        <div className="services__grid">
-          <div className="services__card reveal"></div>
-          <div className="services__card reveal"></div>
-          <div className="services__card reveal"></div>
->>>>>>> a681035d4b5d5088c824be9e6f87ee4c1f10338f
         </div>
       </div>
     </section>

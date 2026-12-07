@@ -9,64 +9,36 @@
 }
 
 .site-footer__inner {
-<<<<<<< HEAD
   max-width: 1120px;
   margin: 0 auto;
   display: flex;
   align-items: center;
   justify-content: space-between;
-=======
-  max-width: 1100px;
-  margin: 0 auto;
-  display: flex;
-  align-items: center;
-  justify-content: center;
->>>>>>> a681035d4b5d5088c824be9e6f87ee4c1f10338f
   gap: 3.5rem;
 }
 
 /* Lado izquierdo */
 .site-footer__brand {
   flex: 1;
-<<<<<<< HEAD
   max-width: 390px;
   display: flex;
   flex-direction: column;
   align-items: flex-start;
   text-align: left;
-=======
-  max-width: 420px;
-  display: flex;
-  flex-direction: column;
-  align-items: center;
-  text-align: center;
->>>>>>> a681035d4b5d5088c824be9e6f87ee4c1f10338f
 }
 
 .site-footer__logo {
   display: inline-flex;
   align-items: center;
-<<<<<<< HEAD
   justify-content: flex-start;
   text-decoration: none;
   margin-bottom: 1rem;
-=======
-  justify-content: center;
-  text-decoration: none;
-  margin-bottom: 0.8rem;
-  width: 100%;
->>>>>>> a681035d4b5d5088c824be9e6f87ee4c1f10338f
 }
 
 /* Logo con tamaño prominente */
 .site-footer__logo-img {
-<<<<<<< HEAD
   height: 115px;
   max-width: 240px;
-=======
-  height: 130px;
-  max-width: 260px;
->>>>>>> a681035d4b5d5088c824be9e6f87ee4c1f10338f
   width: auto;
   object-fit: contain;
   transition: transform 0.2s ease;
@@ -82,7 +54,6 @@
   font-style: italic;
   font-size: 0.85rem;
   line-height: 1.5;
-<<<<<<< HEAD
   color: rgba(244, 244, 244, 0.9);
   margin: 0;
 }
@@ -92,48 +63,24 @@
   width: 1.5px;
   height: 185px;
   background-color: rgba(244, 244, 244, 0.85);
-=======
-  color: #f4f4f4;
-  opacity: 0.95;
-  margin: 0;
-}
-
-/* Línea divisora vertical (2px redondeada) */
-.site-footer__divider {
-  width: 2px;
-  height: 170px;
-  background-color: #f4f4f4;
->>>>>>> a681035d4b5d5088c824be9e6f87ee4c1f10338f
   border-radius: 999px;
   flex-shrink: 0;
 }
 
 /* Lado derecho: Contacto */
 .site-footer__contact {
-<<<<<<< HEAD
   flex: 1.2;
   max-width: 480px;
-=======
-  flex: 1;
-  max-width: 420px;
->>>>>>> a681035d4b5d5088c824be9e6f87ee4c1f10338f
 }
 
 /* Título: Montserrat Black (900) */
 .site-footer__title {
   font-family: 'Montserrat', sans-serif;
   font-weight: 900;
-<<<<<<< HEAD
   font-size: 2.3rem;
   color: #f4f4f4;
   letter-spacing: 0.04em;
   margin: 0 0 1.4rem 0;
-=======
-  font-size: 2.2rem;
-  color: #f4f4f4;
-  letter-spacing: 0.05em;
-  margin: 0 0 1.5rem 0;
->>>>>>> a681035d4b5d5088c824be9e6f87ee4c1f10338f
   text-transform: uppercase;
 }
 
@@ -144,27 +91,16 @@
   margin: 0;
   display: flex;
   flex-direction: column;
-<<<<<<< HEAD
   gap: 0.9rem;
-=======
-  gap: 0.8rem;
->>>>>>> a681035d4b5d5088c824be9e6f87ee4c1f10338f
 }
 
 .site-footer__list li {
   display: flex;
   align-items: center;
-<<<<<<< HEAD
   gap: 0.9rem;
   font-family: 'Montserrat', sans-serif;
   font-weight: 500;
   font-size: 0.9rem;
-=======
-  gap: 0.8rem;
-  font-family: 'Montserrat', sans-serif;
-  font-weight: 500;
-  font-size: 0.88rem;
->>>>>>> a681035d4b5d5088c824be9e6f87ee4c1f10338f
   color: #f4f4f4;
 }
 
@@ -176,11 +112,7 @@
 .site-footer__link {
   display: flex;
   align-items: center;
-<<<<<<< HEAD
   gap: 0.9rem;
-=======
-  gap: 0.8rem;
->>>>>>> a681035d4b5d5088c824be9e6f87ee4c1f10338f
   color: #f4f4f4;
   text-decoration: none;
   transition: opacity 0.2s ease, transform 0.2s ease;
@@ -199,7 +131,6 @@
     text-align: center;
   }
 
-<<<<<<< HEAD
   .site-footer__brand {
     align-items: center;
     text-align: center;
@@ -212,11 +143,6 @@
   .site-footer__divider {
     width: 80%;
     height: 1.5px;
-=======
-  .site-footer__divider {
-    width: 80%;
-    height: 2px;
->>>>>>> a681035d4b5d5088c824be9e6f87ee4c1f10338f
   }
 
   .site-footer__contact {
@@ -241,10 +167,6 @@
   }
 
   .site-footer__logo-img {
-<<<<<<< HEAD
     height: 95px;
-=======
-    height: 100px;
->>>>>>> a681035d4b5d5088c824be9e6f87ee4c1f10338f
   }
 }
