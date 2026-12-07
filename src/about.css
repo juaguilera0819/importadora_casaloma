@@ -1,0 +1,109 @@
+@import url('https://fonts.googleapis.com/css2?family=Montserrat:wght@300;900&display=swap');
+
+.about {
+  width: 100%;
+  background-color: #0b101a;
+  color: #f4f4f4;
+  padding: 5rem 2rem;
+  box-sizing: border-box;
+}
+
+.about__container {
+  max-width: 1200px;
+  margin: 0 auto;
+  display: grid;
+  grid-template-columns: 1fr 1.15fr;
+  gap: 3.5rem;
+  align-items: center;
+}
+
+.about__content {
+  display: flex;
+  flex-direction: column;
+}
+
+/* TÍTULO */
+.about__title {
+  font-family: 'Montserrat', sans-serif;
+  font-weight: 900;
+  color: #f4f4f4;
+  font-size: 3.2rem;
+  letter-spacing: 0.03em;
+  margin: 0 0 1.5rem 0;
+  text-transform: uppercase;
+}
+
+/* DESCRIPCIÓN */
+.about__description {
+  font-family: 'Montserrat', sans-serif;
+  font-weight: 300;
+  color: #f4f4f4;
+  font-size: 1rem;
+  line-height: 1.7;
+  margin: 0;
+  opacity: 0.92;
+}
+
+/* Contenedor de imagen */
+.about__image-box {
+  width: 100%;
+  aspect-ratio: 4 / 3;
+  background-color: #333333;
+  border-radius: 2px;
+  overflow: hidden;
+}
+
+.about__image {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center top;
+  display: block;
+}
+
+/* --- CLASES Y ANIMACIONES AL HACER SCROLL --- */
+.reveal {
+  opacity: 0;
+  transform: translateY(40px);
+  transition: opacity 0.8s cubic-bezier(0.2, 0.8, 0.2, 1),
+              transform 0.8s cubic-bezier(0.2, 0.8, 0.2, 1);
+  will-change: opacity, transform;
+}
+
+.reveal.reveal-active {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+/* Retardo fluido entre título, texto e imagen */
+.about__title.reveal { transition-delay: 0.1s; }
+.about__description.reveal { transition-delay: 0.25s; }
+.about__image-box.reveal { transition-delay: 0.4s; }
+
+/* Responsive */
+@media (max-width: 992px) {
+  .about__container {
+    grid-template-columns: 1fr;
+    gap: 2.5rem;
+  }
+
+  .about__title {
+    font-size: 2.4rem;
+  }
+}
+
+@media (max-width: 640px) {
+  .about {
+    padding: 3.5rem 1.2rem;
+  }
+
+  .about__title {
+    font-size: 1.8rem;
+    text-align: center;
+  }
+
+  .about__description {
+    font-size: 0.9rem;
+    text-align: center;
+  }
+}

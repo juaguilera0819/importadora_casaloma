@@ -1,0 +1,126 @@
+@import url('https://fonts.googleapis.com/css2?family=Montserrat:wght@300;900&display=swap');
+
+.quienes-somos {
+  width: 100%;
+  background-color: #f4f4f4;
+  padding: 5rem 2rem 3rem 2rem;
+  box-sizing: border-box;
+}
+
+.quienes-somos__contenedor {
+  max-width: 1200px;
+  margin: 0 auto;
+  display: grid;
+  grid-template-columns: 1.05fr 1fr;
+  gap: 3.5rem;
+  align-items: center;
+}
+
+/* Caja de la imagen a la izquierda */
+.quienes-somos__caja-imagen {
+  width: 100%;
+  aspect-ratio: 16 / 10;
+  background-color: #333333;
+  border-radius: 2px;
+  overflow: hidden;
+}
+
+.quienes-somos__imagen {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center top;
+  display: block;
+}
+
+/* Contenido de texto alineado a la derecha */
+.quienes-somos__contenido {
+  display: flex;
+  flex-direction: column;
+  text-align: right;
+}
+
+/* TÍTULO */
+.quienes-somos__titulo {
+  font-family: 'Montserrat', sans-serif;
+  font-weight: 900;
+  color: #a31f25;
+  font-size: 3.2rem;
+  letter-spacing: 0.02em;
+  margin: 0 0 1.5rem 0;
+  text-transform: uppercase;
+}
+
+/* DESCRIPCIÓN */
+.quienes-somos__descripcion {
+  font-family: 'Montserrat', sans-serif;
+  font-weight: 300;
+  color: #2b2b2b;
+  font-size: 1.02rem;
+  line-height: 1.65;
+  margin: 0;
+}
+
+/* LÍNEA DIVISORA (Escritorio / Base) */
+.quienes-somos__divisor {
+  max-width: 1120px;
+  height: 2px;
+  background-color: #0b101a;
+  border-radius: 999px;
+  margin: 4.5rem auto 0 auto;
+}
+
+/* --- CLASES Y ANIMACIONES AL HACER SCROLL --- */
+.reveal {
+  opacity: 0;
+  transform: translateY(40px);
+  transition: opacity 0.8s cubic-bezier(0.2, 0.8, 0.2, 1),
+              transform 0.8s cubic-bezier(0.2, 0.8, 0.2, 1);
+  will-change: opacity, transform;
+}
+
+.reveal.reveal-active {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+/* Retardo escalonado para la entrada */
+.quienes-somos__caja-imagen.reveal { transition-delay: 0.1s; }
+.quienes-somos__titulo.reveal { transition-delay: 0.2s; }
+.quienes-somos__descripcion.reveal { transition-delay: 0.35s; }
+.quienes-somos__divisor.reveal { transition-delay: 0.5s; }
+
+/* Responsive */
+@media (max-width: 992px) {
+  .quienes-somos__contenedor {
+    grid-template-columns: 1fr;
+    gap: 2.5rem;
+  }
+
+  .quienes-somos__contenido {
+    text-align: center;
+  }
+
+  .quienes-somos__titulo {
+    font-size: 2.4rem;
+  }
+}
+
+/* --- AJUSTE EXCLUSIVO PARA MÓVIL --- */
+@media (max-width: 640px) {
+  .quienes-somos {
+    padding: 3.5rem 1.2rem 2rem 1.2rem;
+  }
+
+  .quienes-somos__titulo {
+    font-size: 1.8rem;
+  }
+
+  .quienes-somos__descripcion {
+    font-size: 0.95rem;
+  }
+
+  .quienes-somos__divisor {
+    margin-top: 4.5rem;
+  }
+}

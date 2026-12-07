@@ -1,0 +1,109 @@
+@import url('https://fonts.googleapis.com/css2?family=Montserrat:wght@300;900&display=swap');
+
+.nuestra-mision {
+  width: 100%;
+  background-color: #f4f4f4;
+  padding: 3.5rem 2rem 5rem 2rem;
+  box-sizing: border-box;
+}
+
+.nuestra-mision__contenedor {
+  max-width: 1200px;
+  margin: 0 auto;
+  display: grid;
+  grid-template-columns: 1fr 1.05fr;
+  gap: 3.5rem;
+  align-items: center;
+}
+
+.nuestra-mision__contenido {
+  display: flex;
+  flex-direction: column;
+}
+
+/* TÍTULO */
+.nuestra-mision__titulo {
+  font-family: 'Montserrat', sans-serif;
+  font-weight: 900;
+  color: #a31f25;
+  font-size: 3.2rem;
+  letter-spacing: 0.02em;
+  margin: 0 0 1.5rem 0;
+  text-transform: uppercase;
+}
+
+/* DESCRIPCIÓN */
+.nuestra-mision__descripcion {
+  font-family: 'Montserrat', sans-serif;
+  font-weight: 300;
+  color: #2b2b2b;
+  font-size: 1.02rem;
+  line-height: 1.65;
+  margin: 0;
+}
+
+/* Caja de la imagen a la derecha */
+.nuestra-mision__caja-imagen {
+  width: 100%;
+  aspect-ratio: 16 / 10;
+  background-color: #333333;
+  border-radius: 2px;
+  overflow: hidden;
+}
+
+.nuestra-mision__imagen {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center top;
+  display: block;
+}
+
+/* --- CLASES Y ANIMACIONES AL HACER SCROLL --- */
+.reveal {
+  opacity: 0;
+  transform: translateY(40px);
+  transition: opacity 0.8s cubic-bezier(0.2, 0.8, 0.2, 1),
+              transform 0.8s cubic-bezier(0.2, 0.8, 0.2, 1);
+  will-change: opacity, transform;
+}
+
+.reveal.reveal-active {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+/* Secuencia de retardos */
+.nuestra-mision__titulo.reveal { transition-delay: 0.1s; }
+.nuestra-mision__descripcion.reveal { transition-delay: 0.25s; }
+.nuestra-mision__caja-imagen.reveal { transition-delay: 0.4s; }
+
+/* Responsive */
+@media (max-width: 992px) {
+  .nuestra-mision__contenedor {
+    grid-template-columns: 1fr;
+    gap: 2.5rem;
+  }
+
+  .nuestra-mision__contenido {
+    text-align: center;
+  }
+
+  .nuestra-mision__titulo {
+    font-size: 2.4rem;
+  }
+}
+
+@media (max-width: 640px) {
+  .nuestra-mision {
+    padding: 3rem 1.2rem;
+  }
+
+  .nuestra-mision__titulo {
+    font-size: 1.8rem;
+  }
+
+  .nuestra-mision__descripcion {
+    font-size: 0.95rem;
+  }
+}
