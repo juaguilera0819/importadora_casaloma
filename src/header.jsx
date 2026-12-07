@@ -1,24 +1,46 @@
 import React, { useState, useRef, useEffect } from 'react';
 import { Link, useNavigate } from 'react-router-dom';
 import logoImg from '../imagenes/LOGO.png';
+import soporteImg1 from '../imagenes/PRODUCTO-01.png';
+import lucesLedImg1 from '../imagenes/PRODUCTO-04.png';
+import moduloElevaVidriosImg1 from '../imagenes/PRODUCTO-07.png';
+import ppfImg1 from '../imagenes/PRODUCTO-10.png';
+import polarizadosImg1 from '../imagenes/PRODUCTO-13.png';
+import moduloAlarmaImg1 from '../imagenes/PRODUCTO-16.png';
 import './header.css';
 
-// Respaldo temporal mientras colocas los archivos reales en la carpeta imagenes/
-const imgAromatizante = logoImg;
-const imgQuitaOlores = logoImg;
-
-// Productos mock con las imágenes correspondientes asignadas
-const productosMock = Array.from({ length: 24 }, (_, index) => {
-  const esAromatizante = index % 2 === 0;
-  return {
-    id: index + 1,
-    nombre: esAromatizante
-      ? 'Aromatizante para carro Carblock'
-      : 'Quitaolores para carros 500ml',
-    precio: '$50.000',
-    imagen: esAromatizante ? imgAromatizante : imgQuitaOlores,
-  };
-});
+const productosCatalogo = [
+  {
+    id: 1,
+    nombre: 'Soporte bateria',
+    imagen: soporteImg1,
+  },
+  {
+    id: 2,
+    nombre: 'Luces Led',
+    imagen: lucesLedImg1,
+  },
+  {
+    id: 3,
+    nombre: 'Modulo eleva vidrios',
+    imagen: moduloElevaVidriosImg1,
+  },
+  {
+    id: 4,
+    nombre: 'PPF',
+    imagen: ppfImg1,
+  },
+  {
+    id: 5,
+    nombre: 'Polarizados',
+    imagen: polarizadosImg1,
+  },
+  {
+    id: 6,
+    nombre: 'Modulo alarma',
+    imagen: moduloAlarmaImg1,
+  },
+];
 
 export const Header = () => {
   const [isMenuOpen, setIsMenuOpen] = useState(false);
@@ -30,12 +52,12 @@ export const Header = () => {
   const toggleMenu = () => setIsMenuOpen(!isMenuOpen);
   const closeMenu = () => setIsMenuOpen(false);
 
-  // Filtrar sugerencias a medida que se escribe
-  const sugerencias = searchTerm.trim() === ''
-    ? []
-    : productosMock.filter((p) =>
-        p.nombre.toLowerCase().includes(searchTerm.toLowerCase())
-      );
+  const sugerencias =
+    searchTerm.trim() === ''
+      ? []
+      : productosCatalogo.filter((p) =>
+          p.nombre.toLowerCase().includes(searchTerm.toLowerCase())
+        );
 
   const handleSearch = (termToSearch = searchTerm) => {
     setShowDropdown(false);
@@ -57,7 +79,6 @@ export const Header = () => {
     handleSearch(nombreProducto);
   };
 
-  // Cerrar el desplegable si se hace clic fuera del buscador
   useEffect(() => {
     const handleClickOutside = (event) => {
       if (
@@ -75,7 +96,11 @@ export const Header = () => {
     <header className="site-header">
       <div className="site-header__inner">
         <Link to="/" className="site-header__logo" onClick={closeMenu}>
-          <img src={logoImg} alt="Importadora Casaloma Logo" className="site-header__logo-img" />
+          <img
+            src={logoImg}
+            alt="Importadora Casaloma Logo"
+            className="site-header__logo-img"
+          />
         </Link>
 
         {/* Contenedor del Buscador con Autocompletado */}
@@ -97,7 +122,16 @@ export const Header = () => {
             aria-label="Buscar"
             onClick={() => handleSearch()}
           >
-            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round">
+            <svg
+              width="18"
+              height="18"
+              viewBox="0 0 24 24"
+              fill="none"
+              stroke="currentColor"
+              strokeWidth="2"
+              strokeLinecap="round"
+              strokeLinejoin="round"
+            >
               <circle cx="11" cy="11" r="8"></circle>
               <line x1="21" y1="21" x2="16.65" y2="16.65"></line>
             </svg>
@@ -119,8 +153,9 @@ export const Header = () => {
                       className="search-results-dropdown__img"
                     />
                     <div className="search-results-dropdown__info">
-                      <span className="search-results-dropdown__title">{producto.nombre}</span>
-                      <span className="search-results-dropdown__price">{producto.precio}</span>
+                      <span className="search-results-dropdown__title">
+                        {producto.nombre}
+                      </span>
                     </div>
                   </div>
                 ))
@@ -138,14 +173,24 @@ export const Header = () => {
           <Link to="/catalogo">CATÁLOGO</Link>
         </nav>
 
-        <button className={`site-header__hamburger ${isMenuOpen ? 'is-active' : ''}`} onClick={toggleMenu} aria-label="Abrir menú">
-          <span></span><span></span><span></span>
+        <button
+          className={`site-header__hamburger ${isMenuOpen ? 'is-active' : ''}`}
+          onClick={toggleMenu}
+          aria-label="Abrir menú"
+        >
+          <span></span>
+          <span></span>
+          <span></span>
         </button>
       </div>
 
       <nav className={`site-header__mobile-menu ${isMenuOpen ? 'is-open' : ''}`}>
-        <Link to="/" onClick={closeMenu}>INICIO</Link>
-        <Link to="/catalogo" onClick={closeMenu}>CATÁLOGO</Link>
+        <Link to="/" onClick={closeMenu}>
+          INICIO
+        </Link>
+        <Link to="/catalogo" onClick={closeMenu}>
+          CATÁLOGO
+        </Link>
       </nav>
     </header>
   );
