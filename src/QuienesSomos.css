@@ -11,14 +11,20 @@
   max-width: 1200px;
   margin: 0 auto;
   display: grid;
+<<<<<<< HEAD
   grid-template-columns: 1.05fr 1fr;
   gap: 3.5rem;
+=======
+  grid-template-columns: 1fr 1fr;
+  gap: 4rem;
+>>>>>>> a681035d4b5d5088c824be9e6f87ee4c1f10338f
   align-items: center;
 }
 
 /* Caja de la imagen a la izquierda */
 .quienes-somos__caja-imagen {
   width: 100%;
+<<<<<<< HEAD
   aspect-ratio: 16 / 10;
   background-color: #333333;
   border-radius: 2px;
@@ -31,6 +37,11 @@
   object-fit: cover;
   object-position: center top;
   display: block;
+=======
+  aspect-ratio: 1.1 / 1;
+  background-color: #333333;
+  border-radius: 2px;
+>>>>>>> a681035d4b5d5088c824be9e6f87ee4c1f10338f
 }
 
 /* Contenido de texto alineado a la derecha */
@@ -47,7 +58,11 @@
   color: #a31f25;
   font-size: 3.2rem;
   letter-spacing: 0.02em;
+<<<<<<< HEAD
   margin: 0 0 1.5rem 0;
+=======
+  margin: 0 0 2rem 0;
+>>>>>>> a681035d4b5d5088c824be9e6f87ee4c1f10338f
   text-transform: uppercase;
 }
 
@@ -55,26 +70,49 @@
 .quienes-somos__descripcion {
   font-family: 'Montserrat', sans-serif;
   font-weight: 300;
+<<<<<<< HEAD
   color: #2b2b2b;
   font-size: 1.02rem;
   line-height: 1.65;
   margin: 0;
+=======
+  color: #0b101a;
+  font-size: 1.05rem;
+  line-height: 1.7;
+  margin: 0 0 1.5rem 0;
+}
+
+.quienes-somos__descripcion:last-child {
+  margin-bottom: 0;
+>>>>>>> a681035d4b5d5088c824be9e6f87ee4c1f10338f
 }
 
 /* LÍNEA DIVISORA (Escritorio / Base) */
 .quienes-somos__divisor {
+<<<<<<< HEAD
   max-width: 1120px;
   height: 2px;
   background-color: #0b101a;
   border-radius: 999px;
   margin: 4.5rem auto 0 auto;
+=======
+  max-width: 1050px;
+  height: 2px;
+  background-color: #0b101a;
+  border-radius: 999px;
+  margin: 4rem auto 0 auto;
+>>>>>>> a681035d4b5d5088c824be9e6f87ee4c1f10338f
 }
 
 /* --- CLASES Y ANIMACIONES AL HACER SCROLL --- */
 .reveal {
   opacity: 0;
   transform: translateY(40px);
+<<<<<<< HEAD
   transition: opacity 0.8s cubic-bezier(0.2, 0.8, 0.2, 1),
+=======
+  transition: opacity 0.8s cubic-bezier(0.2, 0.8, 0.2, 1), 
+>>>>>>> a681035d4b5d5088c824be9e6f87ee4c1f10338f
               transform 0.8s cubic-bezier(0.2, 0.8, 0.2, 1);
   will-change: opacity, transform;
 }
@@ -87,8 +125,14 @@
 /* Retardo escalonado para la entrada */
 .quienes-somos__caja-imagen.reveal { transition-delay: 0.1s; }
 .quienes-somos__titulo.reveal { transition-delay: 0.2s; }
+<<<<<<< HEAD
 .quienes-somos__descripcion.reveal { transition-delay: 0.35s; }
 .quienes-somos__divisor.reveal { transition-delay: 0.5s; }
+=======
+.quienes-somos__descripcion.reveal:nth-of-type(1) { transition-delay: 0.35s; }
+.quienes-somos__descripcion.reveal:nth-of-type(2) { transition-delay: 0.5s; }
+.quienes-somos__divisor.reveal { transition-delay: 0.65s; }
+>>>>>>> a681035d4b5d5088c824be9e6f87ee4c1f10338f
 
 /* Responsive */
 @media (max-width: 992px) {
@@ -120,6 +164,10 @@
     font-size: 0.95rem;
   }
 
+<<<<<<< HEAD
+=======
+  /* Se bajó el margen superior de la línea en móvil */
+>>>>>>> a681035d4b5d5088c824be9e6f87ee4c1f10338f
   .quienes-somos__divisor {
     margin-top: 4.5rem;
   }

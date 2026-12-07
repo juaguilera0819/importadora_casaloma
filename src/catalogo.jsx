@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 import React, { useEffect, useState } from 'react';
 import { useLocation } from 'react-router-dom';
 import heroCatalogoImg from '../imagenes/Recurso10.png';
@@ -220,17 +221,43 @@ function ImageModal({ modalData, onClose, onChangeIndex }) {
     </div>
   );
 }
+=======
+import React from 'react';
+import { useLocation } from 'react-router-dom';
+import './Catalogo.css';
+
+// Importación de las imágenes desde la carpeta externa "../imagenes"
+import imgAromatizante from '../imagenes/aromatizante.jpg';
+import imgQuitaOlores from '../imagenes/quitaolores.png';
+
+// Generación de productos alternando las imágenes según el tipo
+const productosMock = Array.from({ length: 24 }, (_, index) => {
+  const esAromatizante = index % 2 === 0;
+  return {
+    id: index + 1,
+    nombre: esAromatizante
+      ? 'Aromatizante para carro Carblock'
+      : 'Quitaolores para carros 500ml',
+    precio: '$50.000',
+    imagen: esAromatizante ? imgAromatizante : imgQuitaOlores,
+  };
+});
+>>>>>>> a681035d4b5d5088c824be9e6f87ee4c1f10338f
 
 function Catalogo() {
   const location = useLocation();
   const queryParams = new URLSearchParams(location.search);
   const searchQuery = queryParams.get('search') || '';
+<<<<<<< HEAD
   const [modalData, setModalData] = useState(null);
+=======
+>>>>>>> a681035d4b5d5088c824be9e6f87ee4c1f10338f
 
   const productosFiltrados = productosMock.filter((producto) =>
     producto.nombre.toLowerCase().includes(searchQuery.toLowerCase())
   );
 
+<<<<<<< HEAD
   const handleSelectImage = (data) => {
     setModalData(data);
   };
@@ -254,11 +281,17 @@ function Catalogo() {
         className="catalogo-hero"
         style={{ '--catalogo-hero-bg': `url("${heroCatalogoImg}")` }}
       >
+=======
+  return (
+    <div className="catalogo-page">
+      <section className="catalogo-hero">
+>>>>>>> a681035d4b5d5088c824be9e6f87ee4c1f10338f
         <div className="catalogo-hero__content">
           <h1 className="catalogo-hero__title">
             CATÁLOGO DE<br />PRODUCTOS
           </h1>
           <p className="catalogo-hero__description">
+<<<<<<< HEAD
             Encuentra repuestos y accesorios importados para
             todo tipo de vehículos. Compra al por mayor o al detal
             con asesoría especializada, servicio de instalación y
@@ -266,11 +299,21 @@ function Catalogo() {
           </p>
           <a
             href="https://wa.me/573183839056"
+=======
+            Explora nuestra amplia variedad de autopartes y componentes importados de la más alta calidad. Filtra por marca, modelo o categoría para encontrar la pieza exacta que tu vehículo necesita con entrega rápida y garantía.
+          </p>
+          <a
+            href="https://wa.me/573856693012"
+>>>>>>> a681035d4b5d5088c824be9e6f87ee4c1f10338f
             target="_blank"
             rel="noopener noreferrer"
             className="catalogo-hero__btn"
           >
+<<<<<<< HEAD
             CONTACTANOS
+=======
+            CONTÁCTANOS
+>>>>>>> a681035d4b5d5088c824be9e6f87ee4c1f10338f
           </a>
         </div>
       </section>
@@ -279,6 +322,7 @@ function Catalogo() {
         <div className="products-grid">
           {productosFiltrados.length > 0 ? (
             productosFiltrados.map((producto) => (
+<<<<<<< HEAD
               <ProductCard
                 key={producto.id}
                 producto={producto}
@@ -298,6 +342,27 @@ function Catalogo() {
         onClose={handleCloseModal}
         onChangeIndex={handleChangeIndex}
       />
+=======
+              <div key={producto.id} className="product-card">
+                <div className="product-card__image-container">
+                  <img
+                    src={producto.imagen}
+                    alt={producto.nombre}
+                    className="product-card__image"
+                  />
+                </div>
+                <div className="product-card__info">
+                  <h3 className="product-card__name">{producto.nombre}</h3>
+                  <span className="product-card__price">{producto.precio}</span>
+                </div>
+              </div>
+            ))
+          ) : (
+            <p>No se encontraron productos que coincidan con "{searchQuery}".</p>
+          )}
+        </div>
+      </section>
+>>>>>>> a681035d4b5d5088c824be9e6f87ee4c1f10338f
     </div>
   );
 }

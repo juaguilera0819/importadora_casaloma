@@ -3,9 +3,15 @@ import { Link, useNavigate } from 'react-router-dom';
 import logoImg from '../imagenes/LOGO.png';
 import './header.css';
 
+<<<<<<< HEAD
 // Respaldo temporal mientras colocas los archivos reales en la carpeta imagenes/
 const imgAromatizante = logoImg;
 const imgQuitaOlores = logoImg;
+=======
+// Importación de las imágenes del aromatizante (rosa) y quitaolores (azul)
+import imgAromatizante from '../imagenes/aromatizante.jpg';
+import imgQuitaOlores from '../imagenes/quitaolores.png';
+>>>>>>> a681035d4b5d5088c824be9e6f87ee4c1f10338f
 
 // Productos mock con las imágenes correspondientes asignadas
 const productosMock = Array.from({ length: 24 }, (_, index) => {
@@ -31,8 +37,13 @@ export const Header = () => {
   const closeMenu = () => setIsMenuOpen(false);
 
   // Filtrar sugerencias a medida que se escribe
+<<<<<<< HEAD
   const sugerencias = searchTerm.trim() === ''
     ? []
+=======
+  const sugerencias = searchTerm.trim() === '' 
+    ? [] 
+>>>>>>> a681035d4b5d5088c824be9e6f87ee4c1f10338f
     : productosMock.filter((p) =>
         p.nombre.toLowerCase().includes(searchTerm.toLowerCase())
       );

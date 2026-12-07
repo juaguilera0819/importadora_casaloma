@@ -4,7 +4,11 @@ import './app.css'
 import Header from './header.jsx'
 import Hero from './Hero.jsx'
 import Servicios from './Servicios.jsx'
+<<<<<<< HEAD
 import Nosotros from './about.jsx'
+=======
+import Nosotros from './About.jsx'
+>>>>>>> a681035d4b5d5088c824be9e6f87ee4c1f10338f
 import QuienesSomos from './QuienesSomos.jsx'
 import NuestraMision from './NuestraMision.jsx'
 import Catalogo from './catalogo.jsx'

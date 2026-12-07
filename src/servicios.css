@@ -1,4 +1,8 @@
+<<<<<<< HEAD
 @import url('https://fonts.googleapis.com/css2?family=Montserrat:wght@300;700;800;900&display=swap');
+=======
+@import url('https://fonts.googleapis.com/css2?family=Montserrat:wght@300;900&display=swap');
+>>>>>>> a681035d4b5d5088c824be9e6f87ee4c1f10338f
 
 .services {
   width: 100%;
@@ -21,7 +25,10 @@
   letter-spacing: 0.03em;
   margin-bottom: 1rem;
   text-transform: uppercase;
+<<<<<<< HEAD
   text-align: center;
+=======
+>>>>>>> a681035d4b5d5088c824be9e6f87ee4c1f10338f
 }
 
 /* DESCRIPCIÓN */
@@ -31,9 +38,14 @@
   color: #0b101a;
   font-size: 0.95rem;
   line-height: 1.6;
+<<<<<<< HEAD
   max-width: 760px;
   margin: 0 auto 3.5rem auto;
   text-align: center;
+=======
+  max-width: 800px;
+  margin: 0 auto 3.5rem auto;
+>>>>>>> a681035d4b5d5088c824be9e6f87ee4c1f10338f
 }
 
 /* Grid layout de 3 columnas */
@@ -42,6 +54,7 @@
   grid-template-columns: repeat(3, 1fr);
   gap: 1.5rem;
   width: 100%;
+<<<<<<< HEAD
   align-items: stretch;
 }
 
@@ -55,20 +68,34 @@
 }
 
 .services__image-box {
+=======
+}
+
+/* Tarjetas cuadradas de la maqueta */
+.services__card {
+>>>>>>> a681035d4b5d5088c824be9e6f87ee4c1f10338f
   background-color: #333333;
   width: 100%;
   aspect-ratio: 1 / 1;
   border-radius: 4px;
+<<<<<<< HEAD
   overflow: hidden;
   margin-bottom: 1.25rem;
   transition: transform 0.3s ease, box-shadow 0.3s ease;
 }
 
 .services__card:hover .services__image-box {
+=======
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.services__card:hover {
+>>>>>>> a681035d4b5d5088c824be9e6f87ee4c1f10338f
   transform: translateY(-8px);
   box-shadow: 0 8px 20px rgba(0, 0, 0, 0.15);
 }
 
+<<<<<<< HEAD
 .services__image {
   width: 100%;
   height: 100%;
@@ -104,11 +131,17 @@
   text-align: center;
 }
 
+=======
+>>>>>>> a681035d4b5d5088c824be9e6f87ee4c1f10338f
 /* --- CLASES Y ANIMACIONES AL HACER SCROLL --- */
 .reveal {
   opacity: 0;
   transform: translateY(40px);
+<<<<<<< HEAD
   transition: opacity 0.8s cubic-bezier(0.2, 0.8, 0.2, 1),
+=======
+  transition: opacity 0.8s cubic-bezier(0.2, 0.8, 0.2, 1), 
+>>>>>>> a681035d4b5d5088c824be9e6f87ee4c1f10338f
               transform 0.8s cubic-bezier(0.2, 0.8, 0.2, 1);
   will-change: opacity, transform;
 }
@@ -137,6 +170,10 @@
 /* --- MÓVIL (AJUSTE DE ALTURA) --- */
 @media (max-width: 640px) {
   .services {
+<<<<<<< HEAD
+=======
+    /* Reducimos el padding superior a 1.5rem para elevar el título y el texto */
+>>>>>>> a681035d4b5d5088c824be9e6f87ee4c1f10338f
     padding: 1.5rem 1.5rem 4rem 1.5rem;
   }
 
@@ -144,7 +181,10 @@
     grid-template-columns: 1fr;
     max-width: 320px;
     margin: 0 auto;
+<<<<<<< HEAD
     gap: 2rem;
+=======
+>>>>>>> a681035d4b5d5088c824be9e6f87ee4c1f10338f
   }
 
   .services__title {
@@ -155,8 +195,11 @@
     font-size: 0.88rem;
     margin-bottom: 2rem;
   }
+<<<<<<< HEAD
 
   .services__card-title {
     min-height: auto;
   }
+=======
+>>>>>>> a681035d4b5d5088c824be9e6f87ee4c1f10338f
 }
