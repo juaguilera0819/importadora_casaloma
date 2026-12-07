@@ -1,5 +1,5 @@
 import React, { useEffect, useRef } from 'react';
-import './Servicios.css';
+import './servicios.css';
 import asesoríaImg from '../imagenes/Recurso5.png';
 import instalacionImg from '../imagenes/Recurso4.png';
 import mantenimientoImg from '../imagenes/Recurso3.png';
