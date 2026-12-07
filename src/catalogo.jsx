@@ -19,7 +19,7 @@ import polarizadosImg3 from '../imagenes/PRODUCTO-15.png';
 import moduloAlarmaImg1 from '../imagenes/PRODUCTO-16.png';
 import moduloAlarmaImg2 from '../imagenes/PRODUCTO-17.png';
 import moduloAlarmaImg3 from '../imagenes/PRODUCTO-18.png';
-import './Catalogo.css';
+import './catalogo.css';
 
 const imagenesSoporteBateria = [soporteImg1, soporteImg2, soporteImg3];
 const imagenesLucesLed = [lucesLedImg1, lucesLedImg2, lucesLedImg3];

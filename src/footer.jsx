@@ -1,6 +1,6 @@
 import React from 'react';
 import { Link } from 'react-router-dom';
-import './Footer.css';
+import './footer.css';
 import logoImg from '../imagenes/LOGO.png';
 
 function Footer() {
