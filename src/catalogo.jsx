@@ -39,7 +39,7 @@ const imagenesModuloAlarma = [
 const productosMock = [
   {
     id: 1,
-    nombre: 'Soporte bateria',
+    nombre: 'Seguro de computadora',
     imagenes: imagenesSoporteBateria,
   },
   {
